@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+osmnx
+geopandas
+matplotlib
+shapely
+folium
+requests

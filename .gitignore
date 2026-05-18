@@ -1,0 +1,14 @@
+# Ignore Python bytecode directories
+__pycache__/
+*.pyc
+
+# Ignore local GIS and API data caches
+.cache/
+cache/
+
+# Ignore local visualization reports & plots
+*.html
+*.png
+
+# Ignore virtual environments
+venv/
